@@ -29,7 +29,7 @@ function App() {
       setWeather(null);
       try {
         const response = await fetch(
-          `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=Glasgow`,
+          `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=London`,
         );
         const data = await response.json();
 
