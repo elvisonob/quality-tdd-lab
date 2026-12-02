@@ -62,7 +62,7 @@ function App() {
   }
 
   if (!weather) {
-    return <p>No weather data</p>;
+    return <p>No weather</p>;
   }
   return (
     <div>
