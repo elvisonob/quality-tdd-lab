@@ -54,7 +54,7 @@ function App() {
   }, []);
 
   if (loading) {
-    return <p>booting...</p>;
+    return <p>booting..</p>;
   }
 
   if (error) {
