@@ -66,7 +66,7 @@ function App() {
   }
   return (
     <div>
-      <h2>Weather API</h2>
+      <h2>Weather API readings</h2>
       <div>
         <p>City: {weather.location.name}</p>
         <p>Temperature: {weather.current.feelslike_f} </p>
